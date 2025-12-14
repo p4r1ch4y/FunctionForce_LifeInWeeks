@@ -17,6 +17,7 @@
     "@huggingface/inference": "^2.6.4",
     "@supabase/ssr": "^0.0.10",
     "@supabase/supabase-js": "^2.38.4",
+    "@vercel/analytics": "^1.6.1",
     "framer-motion": "^10.16.16",
     "html2canvas": "^1.4.1",
     "jspdf": "^3.0.1",
